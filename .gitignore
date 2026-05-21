@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Local assets and generated artifacts
+data/
+models/
+logs/
+results/
+result*/
+results*/
+qdrant/
+qdrant*/
+outputs/
+checkpoints/
+*.log
+*.jsonl.tmp
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Paper/source artifacts that may deanonymize the release
+*.pdf
+*.docx
+*.doc
